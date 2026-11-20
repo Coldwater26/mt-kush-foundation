@@ -15,6 +15,7 @@ export default function PressReleasePage() {
   return <article>
     <header className="topo-forest text-cream">
       <div className="mx-auto max-w-5xl px-5 py-14 sm:px-8 sm:py-20">
+        <a href="/press" className="mb-6 inline-block font-bold underline underline-offset-4">Press & news coverage</a>
         <p className="text-sm font-black uppercase tracking-widest text-gold">For immediate release · <time dateTime="2026-11-10">{release.date}</time></p>
         <h1 className="mt-5 font-serif text-4xl font-black leading-tight sm:text-5xl">{release.title}</h1>
         <p className="mt-6 max-w-3xl text-xl leading-8">{release.subtitle}</p>

@@ -6,6 +6,7 @@ import { media } from "@/lib/media";
 import { site } from "@/lib/site";
 export const metadata:Metadata={title:"Videos, Media & Transcripts",description:"Watch Montana Kush Community Foundation films and grant guides. Read complete transcripts and download 60-, 30-, and 15-second videos, vertical editions, and captions.",alternates:{canonical:`${site.url}/media`}};
 export default function MediaPage(){return <>
+  <section className="border-b border-forest/20 bg-white"><div className="mx-auto max-w-7xl px-5 py-5 sm:px-6 lg:px-8"><Link href="/press" className="text-base font-bold text-forest underline underline-offset-4">In the news: read coverage from Montana Standard, Bozeman Daily Chronicle, and more</Link></div></section>
   <PressAnnouncement />
   <section className="topo-forest text-cream"><div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
     <p className="text-sm font-black uppercase tracking-widest text-gold">Montana Media</p><h1 className="mt-4 font-serif text-4xl font-black sm:text-6xl">The stories behind the support.</h1>
