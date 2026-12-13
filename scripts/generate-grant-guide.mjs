@@ -15,7 +15,7 @@ const steps = [
   ["Your information", "Enter your contact name and email, applicant type, and organization and role if applicable. A phone number and website or project link are optional."],
   ["Your project", "Name your project, choose the closest Foundation program, and identify the Montana communities it will serve. Describe the activity, local need, expected beneficiaries and outcomes, project timeline, and when funds are needed."],
   ["Your funding request", "Select $500, $1,000, or $1,500. Describe the overall project budget and list how you will use the requested grant, including each expense and its estimated cost. Other funding secured or pending is optional."],
-  ["Confirmation and submission", "Read and check the three applicant acknowledgments. Select Review application, check your answers, and use Edit application if needed. Then select Submit application and complete FormSubmit’s verification step. Reviewing your answers alone does not send your application. Applications go to pepper@montanakush.org; submitting does not guarantee an award."],
+  ["Confirmation and submission", "Read and check the three applicant acknowledgments. Select Review application, check your answers, and use Edit application if needed. Then select Submit application and wait for the delivery status on this page. Download a copy of your answers; if delivery cannot be confirmed, email the copy to Pepper. Reviewing your answers alone does not send your application. Applications go to pepper@montanakush.org; submitting does not guarantee an award."],
 ];
 const escapeHtml = (text) => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const graph = {
